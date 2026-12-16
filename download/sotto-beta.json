@@ -1,8 +1,8 @@
 {
- "version": "2.0.0-beta.8",
- "file": "sotto-2.0.0-beta.8-x64.exe.gz",
- "size": 16340816,
- "sha256": "10848de71b0c23c21c785d1a86d697de059e9887966d8294d0350d289c32ffc1",
- "sig": "FdQC4jqS3T6X9ossT/wklfnP7wypCJFDjCFpJc5UQi+tXXsRVnMH2NyvvwpwGBHkxppjUnZBIvqcl7vamYo9Aw==",
+ "version": "2.0.0-beta.13",
+ "file": "sotto-2.0.0-beta.13-x64.exe.gz",
+ "size": 18456691,
+ "sha256": "898acc3e9eb05208d2f767e49455986aada695926b557b382613ce9ff0523736",
+ "sig": "9YBrmv12aqBmrfmn3Wb6ccqU5j9bYki3M3+TDtdk4UCfpPzNEPeWFXMIhbIYCrtoY4ui4rd/4mE0EhzmJ9fBBg==",
  "rollout": 100
 }
