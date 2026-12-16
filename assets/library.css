@@ -287,3 +287,12 @@
 .library .doc .btn.ghost:hover{background:var(--bg-2)}
 
 .library .video{box-shadow:0 12px 32px #44311a12}.library .blog-nav{display:flex;flex-wrap:wrap}.library .doc .more-section h2{border:0;padding:0}
+.library .walkthrough{margin:24px auto 36px;max-width:100%}
+.library .walkthrough img{display:block;width:100%;border-radius:16px;border:1px solid var(--line);cursor:zoom-in}
+.library .walkthrough figcaption{font-size:14px;line-height:1.55;color:var(--muted);margin:10px 0}
+.library .walkthrough:has(img[src$="quick.png"]){max-width:580px}
+.library .guide-flow{display:flex;flex-wrap:wrap;list-style:none;padding:0;gap:12px;counter-reset:step}
+.library .guide-flow li{flex:1 1 190px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:15px;counter-increment:step}
+.library .guide-flow li:before{display:block;content:counter(step,decimal-leading-zero);color:var(--accent);margin-bottom:14px}
+.library .guide-flow b{display:block;margin-bottom:6px}
+.library.guide .doc .btn{white-space:normal;height:auto;min-height:40px;padding-block:9px}
