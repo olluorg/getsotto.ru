@@ -208,7 +208,7 @@
       '<button type="button" class="btn ghost small" data-act="qr-save">Скачать QR-код</button>' +
       '<button type="button" class="btn ghost small" data-act="native" hidden>Ещё…</button>' +
       "</div>";
-    document.body.appendChild(dlg);
+    (document.querySelector("main.library") || document.body).appendChild(dlg);
     if (navigator.share) dlg.querySelector("[data-act=native]").hidden = false;
     dlg.addEventListener("click", function (e) {
       if (e.target === dlg) return dlg.close(); // клик по фону
