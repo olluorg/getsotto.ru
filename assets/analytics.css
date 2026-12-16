@@ -1,0 +1,5 @@
+#analytics:not([hidden]){display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px;width:89%;margin:48px auto 0;color:var(--muted);font-size:14px}
+#analytics button,.prefs{font:inherit;color:inherit;background:transparent;cursor:pointer;border:none}
+#analytics button{border:1px solid var(--line);border-radius:8px;padding:7px 12px}
+#analytics button:hover,.prefs:hover{color:var(--accent);text-decoration:underline}
+main>.prefs{display:block;margin:32px auto}
