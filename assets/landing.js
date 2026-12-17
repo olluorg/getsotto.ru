@@ -1,6 +1,19 @@
 // Лендинги sotto: заявка на доступ, видео и цели Метрики. Без зависимостей.
 (function () {
   "use strict";
+  // Начало визита в этой вкладке сохраняется при переходах и перезагрузке.
+  const entered = Math.floor(performance.timeOrigin || Date.now());
+  window.sottoVisitStart = entered;
+  try {
+    const key = 'sotto.visitStart';
+    const saved = Number(sessionStorage.getItem(key));
+    if (Number.isSafeInteger(saved) && saved > 0 && saved <= entered) {
+      window.sottoVisitStart = saved;
+    } else {
+      sessionStorage.setItem(key, String(entered));
+    }
+  } catch { /* Без хранилища таймер работает до перезагрузки. */ }
+
   var cfg = window.SOTTO || {};
   const consent = document.querySelector('#analytics');
   const key = 'sotto.analytics';
